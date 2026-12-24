@@ -2,8 +2,8 @@
 <p align="center">
   <img src="https://img.shields.io/badge/node-v18.16.0-yellowgreen" >
   <img src="https://img.shields.io/badge/npm-v9.5.1-blue" >
-  <img src="https://img.shields.io/badge/vue-v3.3.4-green">
-  <img src="https://img.shields.io/badge/vite-v4.4.5-yellow">
+  <img src="https://img.shields.io/badge/vue-v3.5.48-green">
+  <img src="https://img.shields.io/badge/vite-v6.4.6-yellow">
   <img src="https://img.shields.io/badge/tailwindcss-v3.3.5-blue" >
 </p>
 
@@ -43,11 +43,29 @@ This project uses Vite as the build tool, Vue3 as the front-end framework, and T
 
 ## 🔒 異動紀錄
 
+### 2026-12-24：安全性重大更新
+
+**原因**
+
+GitHub Dependabot 在本專案偵測到 126 則安全警示，其中 3 則為嚴重等級。
+
+**更新內容**
+
+| 項目 | 更新前 | 更新後 |
+| --- | --- | --- |
+| vite | 4.5.0 | 6.4.6 |
+| @vitejs/plugin-vue | 4.4.1 | 5.2.4 |
+| vue | 3.3.8 | 3.5.48 |
+
+其他有漏洞的間接相依套件也一併更新到修補版本。
+
+**結果**：更新後 `npm audit` 回報 0 個漏洞，打包成功，主要頁面與更新前比對顯示正常。
+
 ### 2026-12-24：倉庫由公開改為私人
 
 **評估原因**
 
-GitHub Dependabot 在本專案偵測到以下尚未修復的安全漏洞，因此在更新完成前，先將倉庫改為私人。
+GitHub Dependabot 在本專案偵測到安全漏洞（以下為通知中列出的部分），因此在更新完成前，先將倉庫改為私人。
 
 | 套件 | 嚴重程度 | CVE | 風險 |
 | --- | --- | --- | --- |
@@ -63,4 +81,4 @@ GitHub Dependabot 在本專案偵測到以下尚未修復的安全漏洞，因�
 
 更新後執行 npm run dev 與 npm run build 確認功能正常。修復完成前，不要用 --host 將開發伺服器開放到網路上。
 
-**狀態**：倉庫已改為私人，套件尚未更新。
+**狀態**：已完成。漏洞已於同日修復，見上方「安全性重大更新」。
